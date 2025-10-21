@@ -359,7 +359,8 @@ body .circle-back1 {
 /* Start swiper style */
 .testimonial-card {
   transition: transform 0.3s ease, box-shadow 0.3s ease;
-  max-width: 600px;
+  max-width: 100%;
+  width: 400px;
   position: relative;
   background-color: var(--card-bg);
 }
@@ -512,7 +513,6 @@ body .circle-back1 {
     z-index: 10; */
   }
 }
-
 /* Small tablets */
 @media (min-width: 321px) and (max-width: 768px) {
   .swiper-section .container {
@@ -525,7 +525,6 @@ body .circle-back1 {
     padding: 18px;
   }
 }
-
 /* Medium screens */
 @media (min-width: 769px) and (max-width: 1024px) {
   .swiper-section .container {
@@ -542,7 +541,6 @@ body .circle-back1 {
     max-width: 520px;
   }
 }
-
 /* Desktop */
 @media (min-width: 1025px) {
   .swiper-section .container {
@@ -556,9 +554,7 @@ body .circle-back1 {
     max-width: 50%;
   }
 }
-
 /* End swiper style */
-
 /* Start company card style */
 .company-card {
   width: 150px;
@@ -574,14 +570,11 @@ body .circle-back1 {
   overflow: hidden;
   padding: 10px;
 }
-
 .company2 img {
   width: 110px;
 }
-
 /* End company card style */
 /* Start Subscribe style */
-
 .subscribe {
   background-color: var(--card-bg2);
   border-radius: 129px 20px 20px 20px;
