@@ -13,6 +13,8 @@
   --card-bg2: rgba(223, 214, 250, 0.2);
   --btn-bg: #f1a501;
   --secondary-color: #df6951;
+  --decore-hero: invert(-1%) sepia(43%) saturate(600%) hue-rotate(320deg);
+  
 }
 
 /* Dark theme overrides */
@@ -24,6 +26,7 @@
   --card-bg2: rgba(49, 49, 49, 0.397);
   --btn-bg: #605bff;
   --secondary-color: #ffd3cb;
+   --decore-hero: invert(1) sepia(1) saturate(5) hue-rotate(180deg);
 }
 * {
   margin: 0;
@@ -60,7 +63,9 @@ body {
   z-index: 1000;
   padding: 2rem 8rem;
 }
-
+.collapse ul li a{
+  color: var(--primary-color);
+}
 /* End nav style */
 
 body .circle-back1 {
@@ -96,6 +101,9 @@ body .circle-back1 {
   display: block;
   z-index: -1;
 }
+ .decore-header img {
+   filter: var(--decore-hero);
+  }
 /* Start hero sec style */
 .hero-sec {
   min-height: 100vh;
@@ -369,7 +377,10 @@ body .circle-back1 {
   transform: translateY(-5px);
   box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
 }
-
+.rounded-circle{
+  top: -30px;
+  left: -30px;
+}
 /* Responsive layout for the swiper section */
 .swiper {
   overflow: hidden !important;
@@ -585,7 +596,15 @@ body .circle-back1 {
   margin: 60px auto;
   z-index: 1;
 }
-
+.subscribe .subscribe-fluid {
+  position: absolute;
+  bottom: -126px;
+  right: -90px;
+  width: 150px;
+  height: auto;
+  rotate: 90deg;
+  z-index: -3;
+}
 .subscribe-content h2 {
   font-size: 1.6rem;
   font-weight: 600;
@@ -657,6 +676,7 @@ body .circle-back1 {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 2rem;
+  padding-top: 100px;
 }
 
 .footer-section {
@@ -792,6 +812,7 @@ body .circle-back1 {
     top: 10px;
     display: none;
   }
+ 
   .span-decore::after {
     content: "";
     position: absolute;
